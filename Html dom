@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #title{
+                color:rgb(132, 2, 253);
+                font-style: italic;
+            }
+            #demo{
+                color: rgb(17, 17, 235);
+                font-style: italic;
+            }
+            #body{
+                background-image: url(img.avif);
+            }
+        </style>
+    </head>
+<body id="body">
+
+<h1 id="title">Welcome to my website!
+We are glad to have you here.
+Feel free to explore and enjoy your visit.</h1>
+
+
+<p id="demo">Technology has made life much easier today. 
+    People can get information from around the world within seconds using mobile
+    phones and the internet. Online education, communication, and shopping 
+    have made daily life faster and more convenient. Because of this,
+    technology plays an important role in almost every field.</p>
+
+<button onclick="changeText()">Click Me</button>
+<button onclick="myFunction()">Click Me</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+🟠🟡!!!!!JS Code!!!!🟠🟡
+
+function changeText() {
+    document.getElementById("title").innerHTML = "Welcome to my website!"
+"Thanks for stopping by."
+"I hope you find something interesting here.🌟";
+}
+function myFunction(){
+    document.getElementById("demo").innerHTML = "In today's world, technology has become an important part of human life.With the help of mobile phones and the internet, people canaccess information very quickly.Online learning, communication, and shopping have made people's lives easier and faster. Therefore, technology is considered essential in many different fields."
+}
